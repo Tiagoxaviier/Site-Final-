@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Contato </title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    
+  <header class="cabeçalho">
+        <div class="logo">
+            
+            <img src="Atividade_001\img\Logo_site.png"/>
+        
+                <h1>StreamSpot</h1>
+
+        </div>
+
+
+        <nav class="menu">
+                <a href="index.html"> Início </a>
+                <a href="favoritos.html"> Favoritos </a>
+                <a href="catalogo.html"> Catálogo </a>
+
+        </nav>
+
+    </header>    
+
+    <form class="sugestao" method="post" action="#">
+        <h2> Sugira uma Série para o StreamSpot </h2>
+
+ <div class="form-sug" >
+
+         <label for="nome"> Nome </label>
+         <input
+         type="text"  
+          id="nome"    
+          name="nome"  
+          required
+          placeholder="Digite o seu nome completo"
+          class="input">
+</div>
+
+<div class="form-sug">
+    <label for="serie-filme">Série ou Filme Preferido</label>
+    <input
+        type="text"
+        id="serie-filme"
+        name="serie_filme_preferido"
+        placeholder="Ex: Como se fosse a primeira vez"
+        class="input">
+</div>
+      
+      <div class="form-sug" >
+
+         <label for="nota"> Nota </label>
+         <input
+         type="number"  
+          id="numero"    
+          name="numero"  
+          required
+          min="0"
+          max="10"
+          placeholder="0-10"
+          class="input">
+
+      </div>
+
+    <div class="form-sug">
+
+        <label for="data-hora"> Data e Hora que Assistiu</label>
+        <input
+        type="datetime-local"
+        id="data-hora"
+        name="data_hora_assistida"
+        required
+        class="imput">
+
+    </div>
+
+    <div class="form-sug">
+        <label for="avaliacao-range">Avaliação (1 a 5, sendo 5 o melhor)</label>
+            <input
+        type="range"
+        id="avaliacao-range"
+        name="avaliacao_range"
+        min="1"
+        max="5"
+        step="1"
+        value="3"
+        class="input-range"> 
+    
+    </div>
+
+
+
+    <button type="submit" class="submit"> Enviar </button>
+ </form>
+
+
+<footer class="rodape">
+
+<div class="Redes">
+
+    <p> Acesse a Nossas Redes Sociais: </p>
+
+        <a href="https://web.whatsapp.com" target="_blank" title="Whatsapp"> Whatsapp</a>
+            <img src="Atividade_001\img\logo_wpp.png" alt="Whatsapp">
+
+    <a href="https://www.instagram.com" target="blank" title="Instagram "> Instagram</a>
+        <img src="Atividade_001\img\logo_insta.png" alt="Instagram">
+
+    <a href="https://www.tiktok.com" target="blank" title="TikTok"> TikTok</a>
+        <img src="Atividade_001\img\logo_ttk.png" alt="TikTok">
+
+</div>
+
+<div class="nome">
+
+    <p> Tiago Henrique, Turma: INF08T </p>
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
